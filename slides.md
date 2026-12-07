@@ -11,7 +11,7 @@ revealOptions:
 
 # Neutralité et algorithmes
 
-Élise & Quentin
+Présenté en octobre 26 auprès des étudiants 3ème année à l'ENSIMAG, en lien avec Data For Good
 
 ---
 
@@ -279,107 +279,30 @@ Elle en cumule beaucoup !
 
 ## Comment cela se retrouve dans nos expériences
 
----
-
-### Elise
-
-- Data scientist/analyst dans une PME pendant 2 ans sur des projets d'optimisation de collectes de déchets <!-- .element: class="fragment" -->
-- Projet My City'Challenge : optimisation du positionnement de bennes de tri sélectif dans une ville <!-- .element: class="fragment" -->
-- Travail sur les différentes phases du projet : récolte des données, préparation, stratégie d'analyse, clustering, modèle prédictif, carte de chaleur pour identifier des lieux où déplacer des bennes, expérimentation, rapport <!-- .element: class="fragment" -->
-- Questionnements par rapport aux limites du modèle <!-- .element: class="fragment" -->
-- On juge la qualité d'un modèle sur le critère qu'on a décidé d'optimiser, mais est-ce toujours le bon critère ? <!-- .element: class="fragment" -->
-  
----
-
-### Quentin
-
-- Entreprise majeure du BTP : optimisation de cycles de grue et de tombereaux. Si on optimise ça doit être mieux ? <!-- .element: class="fragment" -->
-- Startup de traitement de données géospatiales : from massification de la rénovation énergétique to pricing assurance <!-- .element: class="fragment" -->
-- Coopérative data pour projets public : conduit par l'impact <!-- .element: class="fragment" -->
+Court focus sur nos parcours (passé ici)
 
 ---
 
 ## Atelier : Quelle gouvernance pour les algorithmes ?
 
-On vous propose de dé/reconstruire des algorithmes, et de réfléchir à qui a une voix dans la manière dont ces systèmes sont décidés, conçus et évalués. 
+Objectif : croiser sur une double échelle pour chaque acteur : 
+- la capacité d'influence (a une voix dans la manière dont des algorithmes publics sont décidés, conçus et évalués)
+- l'impact de l'algorithme
+
+![cas-detude-atelier](pictures/atelier.jpg)
 
 ---
 
-## Les cas d’étude
-
-![cas-detude-atelier](pictures/cas-detude-atelier.png)
-
-
----
-
-## Temps 1 : cartographie d’acteurs
-
-Qui est en prise avec l’algorithme ? 
-Comment l’influence-t-il ? Comment est-il impacté ?
-
----
-
-## Fiche acteur
-
-**Type d’acteur** - Une explication associée
-
-**Influence de l’acteur** - On entend par influence la capacité de l’acteur à orienter 
-la conception de l’algorithme, que ce soit dans son fonctionnement ou dans son existence même. 
-
-**Impacts sur l’acteur** - On entend par impact tout effet positif ou négatif que l’algorithme peut avoir sur la structure. 
-
-*Par exemple : l’algorithme peut-il avoir une conséquence sur la vie d’un administré ? Sur les conditions de travail des agents publics ? Sur les politiques publiques menées par une administration ?*
-
----
-
-## Temps 2 : penser de nouvelles modalités de gouvernance
-
-Dans un monde idéal, quelle(s) forme(s) de gouvernance mettre en place pour permettre à plus d’acteurs d’avoir un poids dans la prise de décision ?
-
----
-
-## Quelques initiatives inspirantes
-
-- ACLU Massachusetts : Community control over police surveillance <!-- .element: class="fragment" -->
-- Algorithme d’attribution de greffons de reins <!-- .element: class="fragment" -->
-- Māori Algorithmic Sovereignty : souveraineté algorithmique maorie <!-- .element: class="fragment" -->
-
-
----
-
-## Fiche gouvernance
-
-**Acteur** - Choisir un acteur sur lequel vous souhaitez vous concentrer
-
-**Influence** - Définissez le type d’influence que l’acteur devrait avoir
-
-**Modalité de gouvernance** - Quelle(s) solution(s) envisager pour permettre à l’acteur de participer à la prise de décision sur le système algorithmique et d’accroître son influence dessus ?
-
-*Vous êtes libres dans les solutions que vous envisagez : cela peut se situer au niveau des interfaces existants pour interagir avec l’algorithme, peut être une proposition de création d’un collectif d’audit citoyen, la création d’une loi pour interdire ou rendre obligatoire certaines pratiques…*
-
----
 
 ## Débat mouvant
 
-D'accord : à gauche / pas d'accord : à droite
-
-**Je suis personnellement responsable si le travail qu'on me demande a un fort risque de biais discriminatoires.** 
-
----
-
-## Débat mouvant
+Organisé pour engager les étudiants à discuter.
 
 D'accord : à gauche / pas d'accord : à droite
 
-**Les algorithmes utilisés dans des domaines critiques (santé, justice, finance) doivent être open source pour permettre leur audit.**
-
----
-
-## Débat mouvant
-
-D'accord : à gauche / pas d'accord : à droite
-
-**Il faut restreindre les entreprises dans leurs usages de l'IA qui ont un fort impact environnemental ?**
+- Je suis personnellement responsable si le travail qu'on me demande a un fort risque de biais discriminatoires.
+- Les algorithmes utilisés dans des domaines critiques (santé, justice, finance) doivent être open source pour permettre leur audit.
+- Il faut restreindre les entreprises dans leurs usages de l'IA qui ont un fort impact environnemental ?
 
 ---
 
@@ -459,92 +382,3 @@ Pas de réponse générale hélas mais quelques pistes : <!-- .element: class="f
 4. Le chiffre global tient-il quand je le découpe ? <!-- .element: class="fragment" -->
 5. D'où vient la demande, et les parties prenantes peuvent-elles contester ou auditer ? <!-- .element: class="fragment" -->
 6. Est-ce que j'ai un regard critique, statistique et citoyen, produit, et pas juste "belle techno" ? <!-- .element: class="fragment" -->
-
----
-
-## Où et comment agir
-
-Dans des assos : 
-- Data for Good
-- La Quadrature du Net
-- The Shift Project
-
-Mais surtout en faisant bien votre métier au quotidien <!-- .element: class="fragment" -->
-
-
----
-
-## Focus Data for Good : quelques exemples de projets
-
----
-
-### Biolit
-
-<!-- .slide: class="img-right" -->
-
-![biolit](pictures/biolit.png)
-
-Améliorer l’analyse des informations récoltées par les citoyen·nes pour mieux surveiller la biodiversité du littoral français en :
-- Optimisant l’identification et la validation des observations
-- Améliorant le partage des données avec les partenaires
-- Valorisant les données via un tableau de bord
-
-2 modèles ML qui aident à traiter des photos d'espèces du littoral :  <!-- .element: class="fragment" -->
-- Le 1er pour détecter l'espèce dans la photo pour cropper autour d'elle  <!-- .element: class="fragment" -->
-- Avant d'envoyer au 2e modèle qui se charge d'analyser l'image croppée pour identifier de quelle espèce il s'agit  <!-- .element: class="fragment" -->
-
-
----
-
-## Focus Data for Good : quelques exemples de projets
-
-<!-- .slide: class="img-right" -->
-
-![pyronear](pictures/pyronear.png)
-
-**Pyronear**
-
-Solution open source de détection précoce des feux de forêt utilisant des stations de surveillance automatisées (images vidéo) pour alerter rapidement les pompiers
-
----
-
-## Rejoindre Data for Good 
-
-https://dataforgood.fr/
-
-![sited4g](pictures/sited4g.png)
-
----
-
-## D4G : Prochaine saison avec 12 projets autour de la démocratie
-
-A partir du 7 novembre
-
-![saison15d4g](pictures/saison15d4g.png)
-
-
----
-
-# Merci, des questions ?
-
----
-
-# En plus 
-
----
-
-## Retour en 1935 : la cartographie radicale
-
-<!-- .slide: class="img-right" -->
-
-![Carte de redlining (HOLC)](pictures/redlining.jpg)
-
-Les mêmes outils peuvent aussi rendre visible
-
-1968-1971 : à Detroit, le géographe William Bunge fait cartographier la ville par ses habitants <!-- .element: class="fragment" -->
-
-2016 : les cartes de redlining numérisées et ouvertes à tous (Mapping Inequality) <!-- .element: class="fragment" -->
-
-> Qui choisit ce qu'on mesure choisit ce qu'on voit <!-- .element: class="fragment" -->
-
-<small>Sources : W. Bunge, Fitzgerald, 1971 ; Université de Richmond</small>
